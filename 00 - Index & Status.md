@@ -11,7 +11,13 @@ tags: [freeborn, index, status]
 
 # Index & Status
 
+> **Freeborn Architecture:** *Policies establish. OAR enforces. Warden proves.*
+
+
 ## Core Map
 
 - **Protocol:** [[Freeborn Weave]] · [[Weavenet]] · [[Weave Domains & Gateway]] · [[Transport Layer]] · [[Noise E2EE]] · [[Wire Format Spec]]
-- **Products:** [[Freeborn Mesh]] · [[Freeborn Remote]] · [[Freeborn Passwords]] · [[Freeborn Drive]] · [[Freeborn Tracker]] · [[Freeborn Mail]]
+- **Mobile & Architecture:** [[Mobile & Multi-App Networking]]
+- **Security:** [[Threat Model]] · [[OAR Protocol]] · [[Weave Warden]]
+- **Products:** [[Freeborn Mesh]] · [[Freeborn Remote]] · [[Freeborn Passwords]] · [[Freeborn Drive]] · [[Freeborn Tracker]] · [[Freeborn Mail]] · [[Freeborn Chat]]
+- **Engineering & Model:** [[Workspace Layout]] · [[Status Matrix]] · [[Account Plane Spec]] · [[Packaging & Release Matrix]] · [[Freemium Boundary]] · [[Air-Gapped Billing]]
