@@ -47,7 +47,7 @@ tags: [freeborn, status, roadmap, transparency]
 
 ## Verification Snapshot
 
-The latest recorded complete Rust workspace gate is at core commit `a33040b`: formatting, locked offline workspace check, 36 tests, strict Clippy, and rustdoc with warnings denied passed. The accompanying result notes record isolated OrbStack QUIC relay and Linux multi-peer TUN proofs from earlier core revisions. Core commits `3b88614`, `0a1334e`, and `9129198` came after that gate. The Mesh `RESULT.md` says a fresh Linux relay/TUN rerun for `9129198` is pending; do not present earlier OrbStack results as evidence for that revision. These local results do not establish production or public-network operation.
+The latest Mesh `RESULT.md` reports a local workspace run passing formatting, all 40 tests, strict Clippy, rustdoc with warnings denied, and `git diff --check`, including trust-material and ordered-session replay/reorder tests. The earlier complete gate at `a33040b` had 36 tests. The live OrbStack relay/TUN runs are from earlier revisions; `RESULT.md` says the fresh relay/TUN rerun for `9129198` is pending. Do not present earlier live results as evidence for that revision. Neither local test run establishes production or public-network operation. See [[Mesh Closure Decision Brief]] for staged options and proposed defaults; none are adopted decisions.
 
 ## Evidence and Open-Item Map
 
