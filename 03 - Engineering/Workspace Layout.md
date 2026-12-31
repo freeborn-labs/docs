@@ -5,7 +5,7 @@ stage: stage-1-poc
 version: 0.1-draft
 license: AGPL-3.0-only
 copyright: Copyright (c) 2026 Freeborn Labs
-updated: 2026-12-28
+updated: 2026-12-31
 tags: [freeborn, rust, workspace, architecture, engineering]
 ---
 
@@ -35,6 +35,8 @@ freeborn-labs/mesh/
 └── apps/
     └── mesh-gui/               # Desktop UI prototype, kept outside the seven-crate workspace
 ```
+
+The core and CLI have local proof-of-concept evidence. The GUI remains outside the Cargo workspace, and current integration between the GUI and the core is not demonstrated. See [[Status Matrix#Evidence and Open-Item Map]]. The CLI and desktop app remain separate products over the shared core; repository placement is unresolved.
 
 ## 3. Crate Invariants
 

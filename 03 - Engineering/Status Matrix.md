@@ -47,4 +47,18 @@ tags: [freeborn, status, roadmap, transparency]
 
 ## Verification Snapshot
 
-The latest recorded complete Rust workspace gate is at core commit `a33040b`: formatting, locked offline workspace check, 36 tests, strict Clippy, and rustdoc with warnings denied passed. The accompanying result notes also record isolated OrbStack QUIC relay and Linux multi-peer TUN proofs. These are local observations, not production or public-network validation. Subsequent uncommitted changes in the core checkout modify trust-file parsing and session tests; they were not included in that gate and have not been verified here. Check [[Transport Layer]] and the source `RESULT.md` for scope and remaining gaps.
+The latest recorded complete Rust workspace gate is at core commit `a33040b`: formatting, locked offline workspace check, 36 tests, strict Clippy, and rustdoc with warnings denied passed. The accompanying result notes record isolated OrbStack QUIC relay and Linux multi-peer TUN proofs from earlier core revisions. Core commits `3b88614`, `0a1334e`, and `9129198` came after that gate. The Mesh `RESULT.md` says a fresh Linux relay/TUN rerun for `9129198` is pending; do not present earlier OrbStack results as evidence for that revision. These local results do not establish production or public-network operation.
+
+## Evidence and Open-Item Map
+
+| Area | Proven or recorded | Still open | Reference |
+| --- | --- | --- | --- |
+| Linux relay and TUN | Earlier isolated OrbStack runs showed opaque QUIC relay forwarding and multi-peer IPv4 TUN delivery with configured peer routes. | Fresh relay/TUN rerun after core `9129198` is pending; no public-network or Raspberry Pi hardware proof. | [[Transport Layer]], [[Freeborn Mesh]] |
+| Mobile platforms | No iOS or Android implementation or validation is recorded. | OS VPN APIs, lifecycle, background behavior, and app sharing need device-specific implementation and tests. | [[Mobile & Multi-App Networking]] |
+| Managed relay and credentials | Local self-hosted relay operation and operator-supplied optional token are recorded; Freeborn service enrollment is absent. | Enrollment, credential issuance, persistence, revocation, and production lifecycle need product design and security review. | [[Transport Layer]], [[Account Plane Spec]] |
+| Policy distribution | Local policy replacement and active-session revocation have been exercised. | Cross-device distribution needs an authorization, trust, and recovery model. | [[Threat Model]], [[Transport Layer]] |
+| Peer datagrams | Current peer traffic uses ordered reliable QUIC streams; `RESULT.md` records stream replay/reorder unit coverage. | Versioned negotiation, end-to-end replay protection, relay handling, MTU rules, and live loss/reorder tests. | [[Transport Layer]], [[Wire Format Spec]] |
+| Upgrade and performance | Direct transport selection and configured relay paths have isolated Linux evidence. | Background QUIC upgrade, migration policy, and comparative performance are not demonstrated. | [[Transport Layer]], [[Mobile & Multi-App Networking]] |
+| GUI integration | Core and CLI are in the Rust workspace; the desktop GUI is outside it. | No current GUI-to-core integration proof or platform testing is recorded. | [[Workspace Layout]] |
+| Production operations | Tests used temporary certificates and private container networks. | Production certificate lifecycle, external reachability, deployment, and service operations remain unverified. | [[Transport Layer]], [[Threat Model]] |
+| Quinn group reporting | Current code uses the Quinn 0.11.12 internal `__rustls-post-quantum-test` accessor; earlier handshake tests recorded the hybrid group. | Recheck the accessor and both-end handshake evidence on every Quinn upgrade. | [[Transport Layer]] |

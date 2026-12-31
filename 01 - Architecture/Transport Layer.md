@@ -36,10 +36,7 @@ The local Linux TUN proof used isolated OrbStack containers with no default rout
 
 ## 3. Open Work
 
-- Test transport selection across real networks, including UDP denial and TCP reachability, while preserving the current certificate and hybrid-group requirements.
-- Decide whether any relay-to-direct or transport migration is wanted; specify privacy effects and failure behavior before implementation.
-- Design and review a versioned datagram path with end-to-end replay handling before moving TUN data off reliable streams.
-- Validate device enrollment, relay lifecycle and public-network operation. Managed relay enrollment and production controls are not implemented.
+See [[Status Matrix#Evidence and Open-Item Map]] for the evidence boundary and dependencies covering datagrams, background upgrade, enrollment, GUI integration, certificates, and public-network operation. Do not replace the ordered v1 stream with hop-level QUIC datagrams; the peer replay and session-reset design is still open.
 
 ## Related Notes
 

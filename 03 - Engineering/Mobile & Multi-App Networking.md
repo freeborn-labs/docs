@@ -32,6 +32,8 @@ The existing local evidence demonstrates Linux peers and relay/TUN traffic on is
 
 More specifically, the isolated multi-peer live TUN run used explicit IPv4 peer routes on Linux. The core also has automatic IPv4/IPv6 address mapping and validation tests, but those do not establish an iOS or Android implementation. See [[Transport Layer]] for the transport and packet-delivery limits.
 
+For the wider proof and closure dependencies, see [[Status Matrix#Evidence and Open-Item Map]].
+
 - **Relay mode:** A configured operator relay can forward authenticated encrypted peer traffic in the local proof. Automatic relay-to-direct upgrade is not implemented; current code does not silently fall back from an explicitly selected relay path.
 - **Address discovery:** Explore parallel IPv4/IPv6 candidates with explicit user and operator policy.
 - **Home-node mapping:** Evaluate PCP, NAT-PMP, or UPnP only with clear opt-in and threat review.
